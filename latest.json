@@ -10,11 +10,11 @@
   },
   "auto": {
     "version": "0.1.0",
-    "build": "202611211613",
-    "url": "https://github.com/ve99dda/opencut-releases/releases/download/auto-202611211613/OpenCut-Auto-202611211613.zip",
-    "page": "https://github.com/ve99dda/opencut-releases/releases/tag/auto-202611211613",
-    "sha256": "c9a7a13afce43894f54681c30f3e43b95a65508c237d2ab05063962e84700a95",
-    "size": 159015700,
-    "notes": "Thử bộ cập nhật tự động. Tự làm mới trình dựng sau mỗi video, xuất nhanh hơn."
+    "build": "202611291451",
+    "url": "https://github.com/ve99dda/opencut-releases/releases/download/auto-202611291451/OpenCut-Auto-202611291451.zip",
+    "page": "https://github.com/ve99dda/opencut-releases/releases/tag/auto-202611291451",
+    "sha256": "d8a9785d7ba91ea2c25cc069a8ff1e00d171fa041c2b46de253924aad40c37c0",
+    "size": 159016750,
+    "notes": "Sửa lỗi hình đen khi video có nhiều clip (trên ~150 clip), xuất nhanh hơn, giảm RAM. Cảnh bắt đầu từ đầu clip không còn chớp đen."
   }
 }
